@@ -1,12 +1,435 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveRight Auto Service</title>
     <link href="./output.css" rel="stylesheet" />
   </head>
-  <title>DriveRight Auto Service</title>
-  <body>
-    <h1 class="text-3xl font-bold underline">DriveRight Auto Service</h1>
+
+  <body class="bg-zinc-950 text-zinc-100">
+    <!-- Top bar -->
+    <header class="border-b border-white/10 bg-zinc-950/70 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <div class="flex items-center gap-3">
+          <div
+            class="grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-amber-400 to-orange-600 text-zinc-950 font-black"
+            aria-hidden="true"
+          >
+            DR
+          </div>
+          <div>
+            <p class="text-lg font-semibold leading-tight">DriveRight Auto Service</p>
+            <p class="text-sm text-zinc-400 -mt-0.5">Honest repairs. Clear pricing.</p>
+          </div>
+        </div>
+
+        <div class="hidden items-center gap-6 sm:flex">
+          <a href="#services" class="text-sm text-zinc-300 hover:text-white">Services</a>
+          <a href="#pricing" class="text-sm text-zinc-300 hover:text-white">Pricing</a>
+          <a href="#reviews" class="text-sm text-zinc-300 hover:text-white">Reviews</a>
+          <a href="#contact" class="text-sm text-zinc-300 hover:text-white">Contact</a>
+          <a
+            href="#contact"
+            class="rounded-xl bg-white px-4 py-2 text-sm font-semibold text-zinc-950 hover:bg-zinc-100"
+          >
+            Book an Appointment
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 -z-10">
+        <div class="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-amber-500/20 blur-3xl"></div>
+        <div class="absolute -right-24 top-24 h-72 w-72 rounded-full bg-orange-500/20 blur-3xl"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-zinc-950 via-zinc-950 to-zinc-950"></div>
+      </div>
+
+      <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 lg:grid-cols-2 lg:items-center lg:py-20">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-zinc-200">
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+            Open today • Same-day service available
+          </div>
+
+          <h1 class="mt-5 text-4xl font-extrabold tracking-tight sm:text-5xl">
+            Reliable auto repair you can <span class="text-amber-400">actually</span> trust.
+          </h1>
+
+          <p class="mt-4 text-zinc-300 leading-relaxed">
+            A clean, professional preview site to show customers your services, pricing,
+            and how easy it is to book. Perfect for turning “maybe” into “let’s do it.”
+          </p>
+
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <a
+              href="#contact"
+              class="inline-flex justify-center rounded-xl bg-gradient-to-r from-amber-400 to-orange-600 px-5 py-3 font-semibold text-zinc-950 hover:opacity-95"
+            >
+              Get a Quote
+            </a>
+            <a
+              href="#services"
+              class="inline-flex justify-center rounded-xl border border-white/15 bg-white/5 px-5 py-3 font-semibold text-white hover:bg-white/10"
+            >
+              See Services
+            </a>
+          </div>
+
+          <dl class="mt-8 grid grid-cols-3 gap-3 text-center">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <dt class="text-xs text-zinc-400">Avg. Rating</dt>
+              <dd class="mt-1 text-xl font-bold">4.9★</dd>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <dt class="text-xs text-zinc-400">Warranty</dt>
+              <dd class="mt-1 text-xl font-bold">12 mo</dd>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <dt class="text-xs text-zinc-400">Turnaround</dt>
+              <dd class="mt-1 text-xl font-bold">Same day</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-xl">
+          <div class="flex items-center justify-between">
+            <p class="text-sm font-semibold text-zinc-200">Today’s Quick Services</p>
+            <span class="text-xs text-zinc-400">Example preview content</span>
+          </div>
+
+          <div class="mt-4 space-y-3">
+            <div class="flex items-start justify-between rounded-2xl border border-white/10 bg-zinc-950/40 p-4">
+              <div>
+                <p class="font-semibold">Oil Change</p>
+                <p class="text-sm text-zinc-400">Synthetic / conventional options</p>
+              </div>
+              <p class="font-semibold text-amber-400">$69+</p>
+            </div>
+
+            <div class="flex items-start justify-between rounded-2xl border border-white/10 bg-zinc-950/40 p-4">
+              <div>
+                <p class="font-semibold">Brake Inspection</p>
+                <p class="text-sm text-zinc-400">Pads, rotors, fluid check</p>
+              </div>
+              <p class="font-semibold text-amber-400">Free</p>
+            </div>
+
+            <div class="flex items-start justify-between rounded-2xl border border-white/10 bg-zinc-950/40 p-4">
+              <div>
+                <p class="font-semibold">Battery & Charging Test</p>
+                <p class="text-sm text-zinc-400">Start/stop & alternator health</p>
+              </div>
+              <p class="font-semibold text-amber-400">$29</p>
+            </div>
+          </div>
+
+          <div class="mt-5 rounded-2xl bg-gradient-to-r from-emerald-400/15 to-cyan-400/10 p-4">
+            <p class="text-sm text-zinc-200">
+              <span class="font-semibold">Pro tip:</span> Add a “Book Online” button and a simple form —
+              most shops see more calls just from making it easy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="mx-auto max-w-6xl px-4 py-14">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="text-3xl font-bold tracking-tight">Services</h2>
+          <p class="mt-2 text-zinc-400">Everything you need to keep your car safe and reliable.</p>
+        </div>
+        <a href="#contact" class="hidden sm:inline-flex rounded-xl border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold hover:bg-white/10">
+          Ask about your vehicle
+        </a>
+      </div>
+
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Card -->
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-zinc-400">Maintenance</p>
+          <p class="mt-2 text-xl font-semibold">Oil & Filter</p>
+          <p class="mt-2 text-zinc-300">Fast service with a checklist so nothing gets missed.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li>• Synthetic & conventional</li>
+            <li>• Multi-point inspection</li>
+            <li>• Fluid top-ups</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-zinc-400">Safety</p>
+          <p class="mt-2 text-xl font-semibold">Brakes</p>
+          <p class="mt-2 text-zinc-300">Pads, rotors, calipers, and brake fluid service.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li>• Free brake inspection</li>
+            <li>• Clear estimates</li>
+            <li>• Test drive included</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-zinc-400">Diagnostics</p>
+          <p class="mt-2 text-xl font-semibold">Check Engine Light</p>
+          <p class="mt-2 text-zinc-300">Scan + explanation in plain English. No guessing.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li>• OBD-II scan</li>
+            <li>• Root cause focus</li>
+            <li>• Repair plan options</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-zinc-400">Comfort</p>
+          <p class="mt-2 text-xl font-semibold">Heating & A/C</p>
+          <p class="mt-2 text-zinc-300">Leaks, recharge, compressors, cabin filters.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li>• A/C performance test</li>
+            <li>• Leak detection</li>
+            <li>• Cabin air filter</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-zinc-400">Handling</p>
+          <p class="mt-2 text-xl font-semibold">Suspension</p>
+          <p class="mt-2 text-zinc-300">Shocks, struts, tie rods, ball joints.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li>• Road noise diagnosis</li>
+            <li>• Alignment check</li>
+            <li>• Ride quality restore</li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-sm text-zinc-400">Electrical</p>
+          <p class="mt-2 text-xl font-semibold">Battery & Alternator</p>
+          <p class="mt-2 text-zinc-300">No-start, weak battery, charging system issues.</p>
+          <ul class="mt-4 space-y-2 text-sm text-zinc-300">
+            <li>• Load testing</li>
+            <li>• Charging check</li>
+            <li>• Install available</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="border-y border-white/10 bg-white/[0.03]">
+      <div class="mx-auto max-w-6xl px-4 py-14">
+        <h2 class="text-3xl font-bold tracking-tight">Transparent pricing</h2>
+        <p class="mt-2 text-zinc-400">Example ranges — you can customize these for the shop.</p>
+
+        <div class="mt-8 grid gap-4 lg:grid-cols-3">
+          <div class="rounded-3xl border border-white/10 bg-zinc-950/40 p-6">
+            <p class="text-lg font-semibold">Basic Care</p>
+            <p class="mt-2 text-zinc-400">Oil, filters, inspections</p>
+            <p class="mt-6 text-4xl font-extrabold">$69+</p>
+            <ul class="mt-5 space-y-2 text-sm text-zinc-300">
+              <li>• Oil change</li>
+              <li>• Tire pressure check</li>
+              <li>• Multi-point inspection</li>
+            </ul>
+          </div>
+
+          <div class="rounded-3xl border border-white/10 bg-zinc-950/40 p-6 ring-1 ring-amber-400/40">
+            <p class="text-lg font-semibold">Most Popular</p>
+            <p class="mt-2 text-zinc-400">Diagnostics + priority scheduling</p>
+            <p class="mt-6 text-4xl font-extrabold">$129+</p>
+            <ul class="mt-5 space-y-2 text-sm text-zinc-300">
+              <li>• Check engine scan</li>
+              <li>• Clear repair plan</li>
+              <li>• Same-day options</li>
+            </ul>
+          </div>
+
+          <div class="rounded-3xl border border-white/10 bg-zinc-950/40 p-6">
+            <p class="text-lg font-semibold">Brake Service</p>
+            <p class="mt-2 text-zinc-400">Pads/rotors + full safety check</p>
+            <p class="mt-6 text-4xl font-extrabold">$249+</p>
+            <ul class="mt-5 space-y-2 text-sm text-zinc-300">
+              <li>• Brake inspection</li>
+              <li>• Parts + labor options</li>
+              <li>• Test drive included</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="mx-auto max-w-6xl px-4 py-14">
+      <h2 class="text-3xl font-bold tracking-tight">What customers say</h2>
+      <p class="mt-2 text-zinc-400">These are placeholder reviews for the preview.</p>
+
+      <div class="mt-8 grid gap-4 lg:grid-cols-3">
+        <figure class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <div class="text-amber-400">★★★★★</div>
+          <blockquote class="mt-3 text-zinc-200">
+            “They explained everything clearly and didn’t pressure me. Car feels brand new.”
+          </blockquote>
+          <figcaption class="mt-4 text-sm text-zinc-400">— Jamie R.</figcaption>
+        </figure>
+
+        <figure class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <div class="text-amber-400">★★★★★</div>
+          <blockquote class="mt-3 text-zinc-200">
+            “Fast turnaround and fair pricing. The online booking made it easy.”
+          </blockquote>
+          <figcaption class="mt-4 text-sm text-zinc-400">— Chris M.</figcaption>
+        </figure>
+
+        <figure class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <div class="text-amber-400">★★★★★</div>
+          <blockquote class="mt-3 text-zinc-200">
+            “No surprises. They called before doing anything extra and showed me the old parts.”
+          </blockquote>
+          <figcaption class="mt-4 text-sm text-zinc-400">— Taylor K.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="border-t border-white/10 bg-white/[0.03]">
+      <div class="mx-auto max-w-6xl px-4 py-14">
+        <h2 class="text-3xl font-bold tracking-tight">FAQ</h2>
+
+        <div class="mt-8 grid gap-4 lg:grid-cols-2">
+          <details class="group rounded-3xl border border-white/10 bg-zinc-950/40 p-6">
+            <summary class="cursor-pointer list-none font-semibold">
+              Do you offer warranties?
+              <span class="float-right text-zinc-400 group-open:rotate-180 transition">▾</span>
+            </summary>
+            <p class="mt-3 text-zinc-300">
+              Yes — this preview uses “12 months” as an example. Set it to whatever the shop offers.
+            </p>
+          </details>
+
+          <details class="group rounded-3xl border border-white/10 bg-zinc-950/40 p-6">
+            <summary class="cursor-pointer list-none font-semibold">
+              Can I get an estimate before work starts?
+              <span class="float-right text-zinc-400 group-open:rotate-180 transition">▾</span>
+            </summary>
+            <p class="mt-3 text-zinc-300">
+              Always. A good site highlights that estimates are clear and approved before repairs.
+            </p>
+          </details>
+
+          <details class="group rounded-3xl border border-white/10 bg-zinc-950/40 p-6">
+            <summary class="cursor-pointer list-none font-semibold">
+              Do you do same-day service?
+              <span class="float-right text-zinc-400 group-open:rotate-180 transition">▾</span>
+            </summary>
+            <p class="mt-3 text-zinc-300">
+              If the shop does, keep it. If not, change it to “next-day” or “by appointment.”
+            </p>
+          </details>
+
+          <details class="group rounded-3xl border border-white/10 bg-zinc-950/40 p-6">
+            <summary class="cursor-pointer list-none font-semibold">
+              What info should customers provide?
+              <span class="float-right text-zinc-400 group-open:rotate-180 transition">▾</span>
+            </summary>
+            <p class="mt-3 text-zinc-300">
+              Vehicle year/make/model, issue description, and best contact time.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mx-auto max-w-6xl px-4 py-14">
+      <div class="grid gap-8 lg:grid-cols-2 lg:items-start">
+        <div>
+          <h2 class="text-3xl font-bold tracking-tight">Contact & booking</h2>
+          <p class="mt-2 text-zinc-400">
+            For the preview, this form doesn’t submit anywhere — it’s just to show what the real site could do.
+          </p>
+
+          <div class="mt-6 grid gap-4">
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <p class="text-sm text-zinc-400">Phone</p>
+              <p class="mt-1 text-xl font-semibold">(555) 123-4567</p>
+              <p class="mt-2 text-sm text-zinc-400">Hours: Mon–Fri 8am–6pm • Sat 9am–2pm</p>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <p class="text-sm text-zinc-400">Address</p>
+              <p class="mt-1 text-xl font-semibold">123 Main Street, Your City</p>
+              <p class="mt-2 text-sm text-zinc-400">Easy parking • Waiting area • Wi-Fi</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="block">
+              <span class="text-sm text-zinc-300">Name</span>
+              <input
+                class="mt-1 w-full rounded-xl border border-white/10 bg-zinc-950/40 px-3 py-2 text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-400/50"
+                placeholder="Alex"
+                type="text"
+              />
+            </label>
+
+            <label class="block">
+              <span class="text-sm text-zinc-300">Phone</span>
+              <input
+                class="mt-1 w-full rounded-xl border border-white/10 bg-zinc-950/40 px-3 py-2 text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-400/50"
+                placeholder="(555) 123-4567"
+                type="tel"
+              />
+            </label>
+
+            <label class="block sm:col-span-2">
+              <span class="text-sm text-zinc-300">Vehicle</span>
+              <input
+                class="mt-1 w-full rounded-xl border border-white/10 bg-zinc-950/40 px-3 py-2 text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-400/50"
+                placeholder="2016 Honda Civic"
+                type="text"
+              />
+            </label>
+
+            <label class="block sm:col-span-2">
+              <span class="text-sm text-zinc-300">What’s going on?</span>
+              <textarea
+                class="mt-1 min-h-[110px] w-full rounded-xl border border-white/10 bg-zinc-950/40 px-3 py-2 text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-400/50"
+                placeholder="Example: squeaking brakes, check engine light, oil change..."
+              ></textarea>
+            </label>
+          </div>
+
+          <button
+            type="button"
+            class="mt-5 w-full rounded-xl bg-white px-5 py-3 font-semibold text-zinc-950 hover:bg-zinc-100"
+          >
+            Request Appointment
+          </button>
+
+          <p class="mt-3 text-xs text-zinc-500">
+            Preview only — connect this to email/SMS or a booking tool later.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10">
+      <div class="mx-auto max-w-6xl px-4 py-10 text-sm text-zinc-400">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <p>© <span id="year"></span> DriveRight Auto Service. All rights reserved.</p>
+          <p>Preview site — built to pitch a modern shop website.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
